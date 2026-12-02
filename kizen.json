@@ -1,6 +1,6 @@
 {
   "name": "Postgres Connection",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "published": true,
   "release_branches": ["main"],
   "api_name": "plugin_postgres",
